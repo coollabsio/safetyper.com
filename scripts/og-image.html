@@ -1,0 +1,89 @@
+<!doctype html>
+<!-- Source for public/og-image.png. Render with scripts/og-image.sh. -->
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  @font-face { font-family: "Geist Sans"; font-weight: 100 900; src: url("../public/fonts/geist-sans-variable.woff2") format("woff2"); }
+  * { margin: 0; box-sizing: border-box; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    font-family: "Geist Sans", sans-serif;
+    color: #f5f5f5;
+    background:
+      radial-gradient(circle at 0% 0%, rgb(34 197 94 / 0.26), transparent 640px),
+      #0a0a0a;
+    position: relative;
+  }
+  .brand { position: absolute; left: 72px; top: 68px; display: flex; align-items: center; gap: 18px; }
+  .brand img { width: 72px; height: 72px; margin: -12px -6px -12px -12px; }
+  .brand span { font-size: 54px; font-weight: 600; letter-spacing: -0.02em; }
+  h1 { position: absolute; left: 72px; top: 210px; width: 560px; font-size: 64px; line-height: 1.06; font-weight: 600; letter-spacing: -0.035em; }
+  h1 i { font-style: normal; color: #4ade80; }
+  p.lead { position: absolute; left: 72px; top: 400px; width: 520px; font-size: 23px; line-height: 1.45; color: #b0b0b0; }
+  .pill { position: absolute; left: 72px; top: 524px; display: inline-flex; align-items: center; gap: 10px; padding: 8px 18px; border-radius: 999px; font-size: 20px; font-weight: 500; color: #86efac; background: rgb(34 197 94 / 0.12); box-shadow: inset 0 0 0 1px rgb(34 197 94 / 0.4); }
+  .pill::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: #86efac; }
+
+  /* Mock of the in-page Safetyper panel, dark theme. */
+  .shot { position: absolute; left: 660px; top: 92px; width: 720px; height: 520px; border-radius: 14px; overflow: hidden; background: #161616; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.1), 0 30px 80px rgb(0 0 0 / 0.6); font-size: 13px; }
+  .bar { display: flex; align-items: center; gap: 8px; height: 42px; padding: 0 16px; border-bottom: 1px solid rgb(255 255 255 / 0.08); color: #a1a1aa; }
+  .bar b { color: #f4f4f5; font-weight: 600; }
+  .bar img { width: 18px; height: 18px; }
+  .bar .count { margin-left: 8px; padding: 2px 8px; border-radius: 999px; font-size: 11px; color: #86efac; background: rgb(34 197 94 / 0.14); }
+  .body { display: flex; gap: 16px; padding: 16px; }
+  .doc { flex: 0 0 290px; align-self: flex-start; padding: 14px 16px; border-radius: 10px; background: #1f1f1f; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.08); color: #d4d4d8; font-size: 14px; line-height: 1.6; }
+  .doc .to { color: #71717a; font-size: 12px; margin-bottom: 10px; }
+  .doc u { text-decoration: underline wavy; text-underline-offset: 3px; }
+  .doc u.r { text-decoration-color: #f87171; }
+  .doc u.b { text-decoration-color: #60a5fa; }
+  .doc u.p { text-decoration-color: #c084fc; }
+  .list { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+  .card { padding: 11px 12px 12px 10px; border-radius: 10px; border-left: 3px solid var(--a); background: #2a2a2a; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.08); }
+  .cat { display: flex; align-items: center; gap: 6px; margin-bottom: 6px; color: var(--a); font-size: 11px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+  .cat::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--a); }
+  .q { font-size: 15px; line-height: 1.35; margin-bottom: 4px; }
+  .q del { color: #a1a1aa; margin-right: 6px; }
+  .q strong { color: #f4f4f5; font-weight: 700; }
+  .ex { color: #a1a1aa; font-size: 12.5px; margin-bottom: 9px; }
+  .actions { display: flex; gap: 8px; }
+  .btn { padding: 5px 12px; border-radius: 6px; font-size: 12.5px; font-weight: 500; color: #f4f4f5; background: rgb(255 255 255 / 0.06); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.1), 0 2px 0 rgb(255 255 255 / 0.08); }
+  .btn.primary { color: #fff; background: linear-gradient(#22c55e, #15803d); box-shadow: inset 0 0 0 1px #166534, 0 2px 0 #052e16; }
+</style>
+</head>
+<body>
+  <div class="brand"><img src="../public/android-launchericon-512-512.png" alt="" /><span>Safetyper</span></div>
+  <h1>Keep your words safe &amp; polished<i>.</i></h1>
+  <p class="lead">A Grammarly alternative, where you own what you type. Bring your own key or run fully local with Ollama.</p>
+  <div class="pill">Open source and free forever</div>
+
+  <div class="shot">
+    <div class="bar"><img src="../public/android-launchericon-512-512.png" alt="" /><b>Safetyper</b><span class="count">3 suggestions</span></div>
+    <div class="body">
+      <div class="doc">
+        <div class="to">To: team@acme.dev</div>
+        Hi team, I <u class="r">recieved</u> the report and I think <u class="b">that basically we should</u> ship it on friday. <u class="p">Let me know asap.</u>
+      </div>
+      <div class="list">
+        <div class="card" style="--a:#f87171">
+          <div class="cat">Spelling</div>
+          <div class="q"><del>recieved</del><strong>received</strong></div>
+          <div class="ex">"i" before "e", except after "c".</div>
+          <div class="actions"><span class="btn primary">Apply</span><span class="btn">Dismiss</span></div>
+        </div>
+        <div class="card" style="--a:#60a5fa">
+          <div class="cat">Conciseness</div>
+          <div class="q"><del>that basically we should</del><strong>we should</strong></div>
+          <div class="ex">Drop filler words to make the point clear.</div>
+          <div class="actions"><span class="btn primary">Apply</span><span class="btn">Dismiss</span></div>
+        </div>
+        <div class="card" style="--a:#c084fc">
+          <div class="cat">Tone</div>
+          <div class="q"><del>Let me know asap.</del><strong>Let me know when you can.</strong></div>
+          <div class="ex">A softer ask reads more polite.</div>
+          <div class="actions"><span class="btn primary">Apply</span><span class="btn">Dismiss</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
